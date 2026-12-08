@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dbeafe"/>
+      <stop offset="0.55" stop-color="#93c5fd"/>
+      <stop offset="1" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#475569"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f172a" stop-opacity=".7"/>
+      <stop offset=".55" stop-color="#0f172a" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#0f172a" stop-opacity=".65"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#sky)"/>
+
+  <path d="M0 420 C260 330 430 360 650 420 C920 495 1130 350 1600 390 L1600 900 L0 900Z" fill="#334155" opacity=".85"/>
+  <path d="M0 520 L1600 500 L1600 900 L0 900Z" fill="url(#road)"/>
+  <path d="M0 570 C350 540 650 610 1000 560 C1260 525 1430 550 1600 530 L1600 900 L0 900Z" fill="#1f2937"/>
+
+  <path d="M760 500 L840 500 L1120 900 L480 900Z" fill="#374151" opacity=".65"/>
+  <path d="M780 535 L820 535 L835 610 L765 610Z" fill="#f8fafc" opacity=".8"/>
+  <path d="M755 670 L845 670 L875 755 L725 755Z" fill="#f8fafc" opacity=".75"/>
+
+  <ellipse cx="350" cy="735" rx="145" ry="48" fill="#020617" opacity=".8"/>
+  <ellipse cx="350" cy="725" rx="112" ry="30" fill="#64748b" opacity=".8"/>
+  <ellipse cx="1260" cy="680" rx="190" ry="58" fill="#020617" opacity=".78"/>
+  <ellipse cx="1260" cy="667" rx="150" ry="38" fill="#64748b" opacity=".75"/>
+  <ellipse cx="890" cy="830" rx="130" ry="42" fill="#020617" opacity=".75"/>
+  <ellipse cx="890" cy="820" rx="96" ry="25" fill="#64748b" opacity=".7"/>
+
+  <path d="M0 0 H1600 V900 H0Z" fill="url(#shade)"/>
+
+  <text x="90" y="150" fill="#ffffff" font-family="Arial, sans-serif" font-size="54" font-weight="700" opacity=".9">ROADWATCH</text>
+  <text x="94" y="198" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" opacity=".8">Building safer, more accountable roads</text>
+</svg>
